@@ -1,0 +1,13 @@
+# Exercício 2 Formação da squad
+
+## 2.1 Responsabilidades de PO, Scrum Master e Developers, prevenindo os equívocos
+
+O Product Owner é responsável por maximizar o valor do produto, sendo dono do Product Backlog: define e comunica o Product Goal, ordena os itens e garante que o backlog seja transparente e compreensível. O Scrum Master é responsável pela eficácia do time e do processo Scrum, atuando como facilitador, coach e removedor de impedimentos, sem distribuir tarefas. Os Developers são os profissionais que criam o Increment a cada Sprint, autogerenciando-se para transformar itens do backlog em valor. Para prevenir os equívocos do contexto: o desenvolvedor que trata o facilitador como distribuidor de tarefas precisa entender que o Scrum Master não atribui trabalho, a squad se autogere e puxa trabalho conforme capacidade; e o Product Owner que sugere qual biblioteca de front-end usar precisa entender que decisões técnicas de como construir pertencem aos Developers, cabendo ao PO o quê e o porquê, não o como.
+
+## 2.2 Fronteiras de autoridade entre PO e SM
+
+Nas situações relatadas, a fronteira é clara: quando o assunto é o que priorizar e qual valor perseguir, decide o Product Owner, e quando o assunto é como o time trabalha e como o processo Scrum funciona, decide o Scrum Master dentro do seu papel de facilitação, sem autoridade hierárquica sobre pessoas. Na prática, o PO decide a ordem do Product Backlog, a meta da Sprint proposta e o que entra na Sprint; o SM decide como conduzir as cerimônias, como ensinar e reforçar o Scrum e como remover impedimentos, mas não decide prioridade nem tarefa técnica. A biblioteca de front-end, portanto, é decisão dos Developers, com o PO podendo expressar restrições de negócio, e a distribuição diária de tarefas não é decisão de ninguém, porque a squad se autogere.
+
+## 2.3 Impacto da composição heterogênea e ação de mitigação
+
+Quatro desenvolvedores vindos de contextos técnicos diferentes tendem a ter vocabulário, padrões de código e expectativas de processo distintos, o que nas primeiras semanas pode gerar retrabalho, conflitos de estilo e lentidão na formação de confiança, reduzindo a capacidade de entregar valor. A ação concreta de mitigação é realizar, na primeira semana, uma sessão de alinhamento técnico e de processo que produza acordos explícitos: padrões mínimos de código, Definition of Done inicial, critérios de revisão e um mapa de competências do time para que o trabalho seja puxado com base em habilidade e não em hierarquia. Isso acelera a formação do time e reduz o risco de o primeiro Increment sair inconsistente.
