@@ -2,7 +2,7 @@
 
 ## 13.1 Registro de riscos e plano de resposta para a expansão
 
-O registro de riscos da expansão foi construído com apoio de IA generativa e revisado manualmente, com os riscos genéricos substituídos por riscos específicos da TarefaZen. A IA sugeriu riscos vagos como "falha de segurança" e "má qualidade do modelo"; a versão revisada especifica o risco de a expansão para todos os usuários ampliar o impacto de sugestões enviesadas por perfil, o risco de a base maior de dados degradar o modelo se os dados de tarefas forem heterogêneos, e o risco de o custo de inferência crescer além do previsto com o volume de usuários. O registro completo está em `exercicio-13/registro-riscos-ia.md`, com risco, probabilidade, impacto, resposta, responsável e status, no mesmo formato do Exercício 11.
+O registro de riscos da expansão foi construído com apoio de IA generativa e revisado manualmente, com os riscos genéricos substituídos por riscos específicos da TarefaZen. A saída original da IA está em `exercicio-13/registro-riscos-gerado.md` e a versão revisada está em `exercicio-13/registro-riscos-revisado.md`. A IA sugeriu riscos vagos como "falha de segurança" e "má qualidade do modelo"; a versão revisada especifica o risco de a expansão ampliar o impacto de sugestões enviesadas por perfil, o risco de a base maior de dados degradar o modelo se os dados de tarefas forem heterogêneos, e o risco de o custo de inferência crescer além do previsto com o volume de usuários. A tabela de revisão que aponta o que foi corrigido está no próprio `registro-riscos-revisado.md`.
 
 ## 13.2 Ferramentas de rastreabilidade
 
@@ -10,15 +10,6 @@ As ferramentas escolhidas são MLflow para rastrear experimentos e versões do m
 
 ## 13.3 Adoção escalável e dashboard de progresso
 
-A adoção escalável deve ser feita em três ondas: primeiro, a TarefaZen consolida o uso das três ferramentas e documenta o padrão no repositório da Constela Softwares; segundo, as squads que já vão construir IA adotam o mesmo padrão com um guia de onboarding e um template de projeto no MLflow; terceiro, a empresa define um repositório central de modelos e um conjunto mínimo de métricas obrigatórias por tipo de modelo. O dashboard de progresso deve integrar o Jira à ferramenta de rastreabilidade escolhida, mostrando em tempo real o status das Sprints, as métricas de fluxo do Exercício 8, as versões do modelo em avaliação e os riscos abertos do Exercício 11, para que a comunicação de progresso não dependa de reuniões manuais.
-
-```mermaid
-flowchart LR
-    Jira["Jira\nSprints, board, itens"] --> Dash["Dashboard de progresso"]
-    MLflow["MLflow\nexperimentos e versões do modelo"] --> Dash
-    DVC["DVC\nversões dos dados"] --> Dash
-    W["W&B\nmétricas de avaliação"] --> Dash
-    Dash --> ST["Stakeholders\ndiretoria e squads futuras"]
-```
+A adoção escalável deve ser feita em três ondas: primeiro, a TarefaZen consolida o uso das três ferramentas e documenta o padrão no repositório da Constela Softwares; segundo, as squads que já vão construir IA adotam o mesmo padrão com um guia de onboarding e um template de projeto no MLflow; terceiro, a empresa define um repositório central de modelos e um conjunto mínimo de métricas obrigatórias por tipo de modelo. O dashboard de progresso deve integrar o Jira à ferramenta de rastreabilidade escolhida, mostrando em tempo real o status das Sprints, as métricas de fluxo do Exercício 8, as versões do modelo em avaliação e os riscos abertos, para que a comunicação de progresso não dependa de reuniões manuais.
 
 O esboço de dashboard deve ter quatro blocos: fluxo, com cycle time, throughput e eficiência; modelo, com versão em avaliação e métricas de erro e confiabilidade; riscos, com riscos abertos e status de mitigação; e decisões, com as últimas decisões registradas no template do Exercício 4. A ferramenta de rastreamento principal é o MLflow, com o Jira como fonte de dados de fluxo e o dashboard consumindo os dois via API.

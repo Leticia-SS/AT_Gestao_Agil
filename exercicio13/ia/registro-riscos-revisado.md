@@ -1,6 +1,6 @@
 # Registro de Riscos e Plano de Resposta, Expansão da Sugestão de Prazos, TarefaZen
 
-Registro de riscos da expansão da funcionalidade de sugestão de prazos para todos os usuários, construído com apoio de IA generativa e revisado manualmente. Riscos genéricos sugeridos pela IA foram substituídos por riscos específicos da TarefaZen. Este documento complementa o `exercicio-11/riscos-ia.md` e serve de referência para as squads futuras da Constela Softwares.
+Registro de riscos da expansão da funcionalidade de sugestão de prazos para todos os usuários, construído com apoio de IA generativa e revisado manualmente. Riscos genéricos sugeridos pela IA foram substituídos por riscos específicos da TarefaZen. Este documento complementa o registro de riscos do Exercício 11 e serve de referência para as squads futuras da Constela Softwares.
 
 ## Informações gerais
 
@@ -8,10 +8,10 @@ Registro de riscos da expansão da funcionalidade de sugestão de prazos para to
 | --- | --- |
 | Projeto | TarefaZen, expansão da sugestão de prazos |
 | Versão do documento | v0.1 |
-| Responsável pelo documento | [nome do facilitador ágil] |
-| Time / integrantes | PO [nome], SM [nome], Developers [nomes], engenheiro de dados [nome] |
-| Última revisão | [DD/MM/AAAA] |
-| Próxima revisão prevista | [DD/MM/AAAA] |
+| Responsável pelo documento | Leticia, facilitadora ágil |
+| Time / integrantes | PO da TarefaZen, facilitadora ágil, quatro developers, engenheiro de dados |
+| Última revisão | 09/12/2026 |
+| Próxima revisão prevista | 23/12/2026 |
 
 ## Escala de avaliação
 
@@ -45,7 +45,7 @@ Probabilidade: Baixa, Média, Alta. Impacto: Baixo, Médio, Alto, Crítico. Stat
 
 | Versão | Data | Autor | O que mudou |
 | --- | --- | --- | --- |
-| v0.1 | 08/12/2026 | [nome] | Primeira versão do registro de riscos da expansão |
+| v0.1 | 09/12/2026 | Leticia | Primeira versão do registro de riscos da expansão, já revisada |
 
 ## Pendências em aberto
 

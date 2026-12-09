@@ -4,7 +4,7 @@
 Product Owner, Scrum Master e Developers.
 
 ## Dados apresentados
-CFD do Exercício 8 com acúmulo em revisão (fila de 0 a 5 itens, saída menor que entrada). Eficiência de fluxo de 33,3% antes da mudança e 62,5% depois. Cycle time médio de 4,5 dias e throughput de 5,5 itens por semana. Velocity caindo de 19 para 13 pontos entre a S3 e a S6, com risco para a entrega prometida ao cliente-piloto.
+CFD acumulado do Exercício 8 com acúmulo em revisão (fila de 0 a 5 itens, saída menor que entrada). Eficiência de fluxo de 44,9% antes da mudança e 62,5% depois. Cycle time médio de 4,45 dias e throughput de 5,5 itens por semana. Velocity caindo de 19 para 13 pontos entre a S3 e a S6, com risco para a entrega prometida ao cliente-piloto.
 
 ## O que foi bem
 **[CORRIGIDO]** A squad manteve o fluxo de desenvolvimento ativo, concluiu itens de valor para os pilotos e identificou o gargalo com dados, não com impressão.
@@ -18,7 +18,7 @@ CFD do Exercício 8 com acúmulo em revisão (fila de 0 a 5 itens, saída menor 
 - **[CORRIGIDO]** Separar no board a revisão de mudanças críticas (sênior) da revisão de mudanças simples (pares). Responsável: Developers. Vínculo com a eficiência de fluxo do 9.1.
 - **[CORRIGIDO]** Acompanhar o throughput semanal por duas Sprints após as mudanças e revisar na próxima retrospectiva. Responsável: Scrum Master. Vínculo com o insight 7 corrigido.
 - **[REMOVIDO]** "Melhorar a comunicação do time" foi removido por ser genérico, sem dono nem prazo, e substituído pelas ações acima.
-- **[REMOVIDO]** "Reduzir o cycle time" foi removido por ser meta vaga, substituído pela meta concreta de reduzir a espera em revisão de 4 para 1,5 dia.
+- **[REMOVIDO]** "Reduzir o cycle time" foi removido por ser meta vaga, substituído pela meta concreta de reduzir a espera em revisão de 2,45 para 1,5 dia.
 - **[REMOVIDO]** "O PO deve acompanhar as revisões de código" foi removido porque o PO não revisa código, é papel dos Developers.
 - **[REMOVIDO]** "Adotar IA para revisão automática" foi removido por estar fora do escopo do trimestre e sem avaliação de custo, risco e maturidade.
 - **[REMOVIDO]** "Aumentar a motivação com dinâmicas" foi removido porque os dados não medem motivação e o gargalo de revisão explica a queda de velocity.
