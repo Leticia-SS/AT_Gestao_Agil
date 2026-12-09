@@ -6,13 +6,13 @@ Relatório técnico que acompanha a entrega do AT da TarefaZen, com a explicaç�
 
 | Campo | Preenchimento |
 | --- | --- |
-| Aluno | [nome] |
+| Aluno | Leticia Saraiva |
 | Disciplina | Gestão Ágil de Projetos e Produtos de Software |
 | Projeto | TarefaZen, Constela Softwares |
 | Repositório | https://github.com/Leticia-SS/AT_Gestao_Agil.git |
 | Vídeo | [link do YouTube não listado, registrado em video/link-youtube.md] |
 | Versão do relatório | v1.0 |
-| Data | [DD/MM/AAAA] |
+| Data | 09/12/2026 |
 
 ## Como ler este relatório
 
