@@ -1,0 +1,13 @@
+# Exercício 12 Documentação e comunicação assistidas por IA
+
+## 12.1 Relatório de status gerado por IA e validação
+
+O relatório de status foi gerado a partir das atualizações hipotéticas da Sprint: a squad concluiu o fluxo de criação de tarefas com testes automatizados cobrindo o fluxo principal; o ajuste na IA de sugestão de prazos avançou para a fase de avaliação com MAE de 1,8 dia e erro grave de 4%; o gargalo de revisão foi reduzido com o rodízio de revisores, mas ainda há fila de 2 itens em revisão; a diretoria pediu a melhoria visual do board para a demonstração externa e o PO sinalizou que ela não entra nesta Sprint por causa do CD3; e o treinamento de dois desenvolvedores no checklist de revisão está em andamento. A versão original da IA e a versão revisada estão em `exercicio-12/ia/relatorio-status-gerado.md` e `exercicio-12/ia/relatorio-status-revisado.md`. Na validação manual, a IA inventou que o modelo já estava em produção, generalizou o gargalo como "resolvido", apresentou a melhoria visual como aprovada para a próxima Sprint sem base na atualização, e omitiu a decisão de priorização por CD3. Corrigi cada ponto e destaquei as correções.
+
+## 12.2 Template de documentação assistido por IA
+
+O template reutilizável deve cobrir decisões técnicas, riscos e progresso, com seções fixas para decisão, contexto, alternativas, responsável, status e vínculo com o registro do Exercício 4, além de seção de riscos com vínculo ao `riscos-ia.md` do Exercício 11 e seção de progresso com vínculo às métricas do Exercício 8. O template deve ser entregue em arquivo separado, `exercicio-12/ia/template-doc-ia.md`, com a versão gerada pela IA e a versão revisada pelo aluno, no mesmo padrão do Exercício 4.
+
+## 12.3 Critérios para delegar à IA e quando exige revisão humana
+
+Delegar à IA é apropriado quando a tarefa é de síntese de dados já registrados, com baixo risco de erro material e revisão humana prevista, como gerar um rascunho de relatório de status a partir de atualizações da Sprint, ou resumir uma ata de retrospectiva já discutida. Exige revisão humana obrigatória quando a tarefa envolve decisão de priorização, avaliação de risco, comunicação sensível a stakeholders ou dados de modelo que ainda não foram validados. Exemplos da iniciativa de sugestão de prazos: gerar o rascunho do relatório de status da Sprint é apropriado delegar, desde que o PO revise antes de enviar; decidir se o modelo expande do piloto para todos os usuários com base nas métricas é decisão humana obrigatória, porque envolve apetite a risco da diretoria e impacto direto nos usuários, e nenhuma saída de IA deve substituir essa decisão.
