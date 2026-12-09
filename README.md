@@ -10,7 +10,7 @@ Relatório técnico que acompanha a entrega do AT da TarefaZen, com a explicaç�
 | Disciplina | Gestão Ágil de Projetos e Produtos de Software |
 | Projeto | TarefaZen, Constela Softwares |
 | Repositório | https://github.com/Leticia-SS/AT_Gestao_Agil.git |
-| Vídeo | [link do YouTube não listado, registrado em video/link-youtube.md] |
+| Vídeo | https://www.loom.com/share/52b2748417f842099075226582b9e970|
 | Versão do relatório | v1.0 |
 | Data | 09/12/2026 |
 
