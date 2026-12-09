@@ -1,4 +1,4 @@
-# Relatório Técnico, TarefaZen (AT de Engenharia de Requisitos e Análise de Negócios)
+# Relatório Técnico, TarefaZen (AT de Gestão Ágil de Projetos e Produtos de Software)
 
 Relatório técnico que acompanha a entrega do AT da TarefaZen, com a explicação das decisões de cada exercício, a memória de cálculo dos exercícios quantitativos (6, 8 e 9) e a indicação das imagens dos gráficos e diagramas para a versão de leitura no Google Docs.
 
@@ -7,9 +7,9 @@ Relatório técnico que acompanha a entrega do AT da TarefaZen, com a explicaç�
 | Campo | Preenchimento |
 | --- | --- |
 | Aluno | [nome] |
-| Disciplina | Engenharia de Requisitos e Análise de Negócios |
+| Disciplina | Gestão Ágil de Projetos e Produtos de Software |
 | Projeto | TarefaZen, Constela Softwares |
-| Repositório | [link do GitHub] |
+| Repositório | https://github.com/Leticia-SS/AT_Gestao_Agil.git |
 | Vídeo | [link do YouTube não listado, registrado em video/link-youtube.md] |
 | Versão do relatório | v1.0 |
 | Data | [DD/MM/AAAA] |
